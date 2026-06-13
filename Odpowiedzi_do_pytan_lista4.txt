@@ -1,0 +1,95 @@
+1. Read-only można tylko czytać, mutable można zmieniać.
+
+2. Żeby kompilator pilnował, co można modyfikować.
+
+3. List zachowuje kolejność i może mieć duplikaty.
+
+4. Set nie ma duplikatów.
+
+5. Bo w Secie liczy się zawartość, nie kolejność.
+
+6. Map przechowuje pary klucz-wartość. Klucz identyfikuje wartość.
+
+7. Stara wartość zostanie nadpisana.
+
+8. for((k,v) in map) od razu mamy klucz i wartość osobno.
+
+9. map zamienia elementy na inne.
+
+10. map zmienia elementy, mapKeys klucze, mapValues wartości.
+
+11. zip łączy kolekcje parami, unzip rozdziela. Bierze długość krótszej.
+
+12. associateBy tworzy klucze, associateWith tworzy wartości.
+
+13. associateBy gdy jeden element = jeden klucz, groupBy gdy wiele elementów pod jednym kluczem.
+
+14. groupBy grupuje elementy. Zwraca zwykle Map<K, List<V>>.
+
+15. all = wszystkie, any = przynajmniej jeden, none = żaden.
+
+16. filter wybiera elementy, map je przekształca.
+
+17. Klasa to szablon, obiekt to jej instancja.
+
+18. init wykonuje się przy tworzeniu obiektu.
+
+19. Gdy potrzeba dodatkowych sposobów tworzenia obiektu.
+
+20. public, private, protected, internal.
+
+21. Data class automatycznie generuje equals, hashCode, toString itd.
+
+22. copy tworzy kopię z możliwością zmiany wybranych pól.
+
+23. == porównuje zawartość, === referencję.
+
+24. Tylko pola z konstruktora głównego.
+
+25. Enum przechowuje stałe wartości.
+
+26. open pozwala dziedziczyć, override nadpisuje, final override blokuje dalsze nadpisanie.
+
+27. Abstrakcyjna może mieć metody abstrakcyjne, open nie musi.
+
+28. abstract fun nie ma implementacji, open fun ma.
+
+29. Sealed class ogranicza możliwe podtypy.
+
+30. Bo znamy wszystkie możliwe stany programu.
+
+31. Nested nie ma dostępu do zewnętrznej klasy, inner ma.
+
+32. Inner działa na konkretnej instancji klasy zewnętrznej. this@Outer wskazuje na nią.
+
+33. Object tworzy singleton.
+
+34. Tworzy się dopiero przy pierwszym użyciu.
+
+35. Object declaration jest nazwany, object expression anonimowy.
+
+36. Gdy potrzebny jest jednorazowy obiekt.
+
+37. Tak, może implementować interfejs i dziedziczyć po klasie.
+
+38. Data object to singleton z wygenerowanym toString, equals itp.
+
+39. Interfejs definiuje kontrakt, czyli co klasa ma implementować.
+
+40. Można implementować wiele interfejsów, ale dziedziczyć tylko po jednej klasie.
+
+41. Trzeba nadpisać metodę i wskazać konkretną implementację.
+
+42. Pozwala traktować różne klasy jako jeden typ.
+
+43. To pusty interfejs służący do oznaczania klas.
+
+44. Interfejs z jedną metodą abstrakcyjną.
+
+45. Żeby korzystać z lambd i SAM.
+
+46. Można przekazać lambdę zamiast tworzyć obiekt interfejsu.
+
+47. Companion object przechowuje rzeczy wspólne dla klasy.
+
+48. Klasa generyczna działa na różnych typach i daje bezpieczeństwo typów.

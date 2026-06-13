@@ -1,0 +1,78 @@
+1. Any to nadtyp wszystkich klas. Any? może dodatkowo przyjmować null.
+
+2. Unit = funkcja nic nie zwraca. Nothing = funkcja nigdy nie kończy się normalnie (np. throw).
+
+3. val jest tylko do odczytu, var można zmieniać.
+
+4. Bo val blokuje zmianę referencji, ale obiekt nadal może być modyfikowalny.
+
+5. Do stałych znanych podczas kompilacji. Tylko typy proste i String.
+
+6. Chroni przed NullPointerException. Typ nullowalny zapisujemy np. String?.
+
+7. Pozwala bezpiecznie wywołać metodę na obiekcie, który może być nullem.
+
+8. Zwraca wartość po lewej, a gdy null to po prawej. Np. name ?: "brak".
+
+9. Wymusza brak nulla. Jak będzie null to dostaniemy NPE.
+
+10. when jest bardziej rozbudowany, może zwracać wartość i działać na różnych warunkach.
+
+11. 1..5 = 1-5
+    1 until 5 = 1-4
+    5 downTo 1 = 5-1
+    1..10 step 2 = co drugi element
+
+12. Stack przechowuje wywołania metod i zmienne lokalne. Heap przechowuje obiekty.
+
+13. Na stos trafiają zmienne lokalne i referencje. Na stertę obiekty.
+
+14. Zamiana typu prostego na obiekt. Występuje np. przy generykach.
+
+15. Gdy nie ma już do niego żadnych referencji.
+
+16. Mark - oznaczanie żywych obiektów.
+    Sweep - usuwanie śmieci.
+    Compact - porządkowanie pamięci.
+
+17. Większość obiektów żyje bardzo krótko.
+
+18. Eden - nowe obiekty.
+    Survivor - obiekty które przeżyły GC.
+    Old Gen - długowieczne obiekty.
+
+19. Obiekty są nadal referencjonowane mimo że nie są potrzebne.
+
+20. Można pomijać argumenty i podawać je po nazwie.
+
+21. Pozwala przekazać dowolną liczbę argumentów. Np. fun x(vararg a:Int).
+
+22. Dodaje funkcje do istniejących klas bez dziedziczenia.
+
+23. Pozwala wywołać funkcję jak operator. Np. a to b.
+
+24. Funkcja przyjmująca lub zwracająca inną funkcję.
+
+25. Lambda to anonimowa funkcja. Funkcja nazwana ma własną nazwę.
+
+26. Pozwalają przekazać funkcję jako argument.
+
+27. let - it, zwraca wynik bloku.
+    run - this, zwraca wynik bloku.
+    apply - this, zwraca obiekt.
+    also - it, zwraca obiekt.
+
+28. Usuwa narzut związany z wywołaniem lambdy.
+
+29. Optymalizuje rekurencję ogonową do pętli.
+
+30. Funkcja działająca dla różnych typów. Np. fun <T> print(x:T).
+
+31. Np. <T : Number>. where pozwala dodać więcej ograniczeń.
+
+32. Informacje o typach generycznych są usuwane podczas działania JVM.
+
+33. Pozwala odczytać typ generyczny w runtime. Działa tylko z inline.
+
+34. Możliwość definiowania operatorów dla własnych klas.
+    Np. operator fun plus(other: Vector).

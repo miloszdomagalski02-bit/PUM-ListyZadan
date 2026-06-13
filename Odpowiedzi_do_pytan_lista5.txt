@@ -1,0 +1,93 @@
+1. lateinit używamy gdy zmienna zostanie zainicjalizowana później.
+
+2. Dostaniemy wyjątek UninitializedPropertyAccessException.
+
+3. Sprawdza czy lateinit został już zainicjalizowany.
+
+4. Delegacja przekazuje obsługę właściwości do innego obiektu.
+
+5. by wskazuje delegata.
+
+6. getValue() i setValue().
+
+7. Daje informacje o właściwości, np. jej nazwę.
+
+8. Oznacza dowolny typ. Dzięki temu delegat działa uniwersalnie.
+
+9. Tworzy obiekt dopiero przy pierwszym użyciu.
+
+10. Observable reaguje na zmianę wartości. Callback jest po zmianie.
+
+11. Wywoływana przed zmianą. true akceptuje zmianę, false odrzuca.
+
+12. AndroidManifest opisuje aplikację, aktywności i uprawnienia.
+
+13. activity to pojedynczy ekran aplikacji.
+
+14. Intent służy do komunikacji między komponentami Androida.
+
+15. Explicit Intent wskazuje konkretny komponent.
+
+16. Implicit Intent określa akcję do wykonania.
+
+17. Extras pozwalają przekazać dane przez Intent.
+
+18. onCreate() wywołuje się przy tworzeniu Activity.
+
+19. onStart() gdy ekran staje się widoczny.
+
+20. onResume() gdy użytkownik może korzystać z aplikacji.
+
+21. onPause() gdy aplikacja traci fokus.
+
+22. onStop() gdy Activity przestaje być widoczna.
+
+23. onDestroy() przy usuwaniu Activity.
+
+24. Cykl życia pozwala Androidowi zarządzać zasobami.
+
+25. Zmiana orientacji zwykle tworzy Activity od nowa.
+
+26. remember przechowuje stan tylko do recomposition.
+
+27. rememberSaveable zapisuje stan także po zmianie konfiguracji.
+
+28. Composable to funkcja budująca UI.
+
+29. Recomposition to ponowne przerysowanie UI.
+
+30. State powoduje automatyczną aktualizację UI po zmianie danych.
+
+31. mutableStateOf tworzy obserwowalny stan.
+
+32. Column układa elementy pionowo.
+
+33. Row układa elementy poziomo.
+
+34. Box pozwala nakładać elementy na siebie.
+
+35. Modifier służy do konfiguracji wyglądu i zachowania komponentu.
+
+36. Spacer dodaje odstęp między elementami.
+
+37. Text wyświetla tekst.
+
+38. Button tworzy przycisk.
+
+39. TextField umożliwia wpisywanie danych.
+
+40. OutlinedTextField to TextField z obramowaniem.
+
+41. keyboardOptions pozwala ustawić typ klawiatury.
+
+42. KeyboardType.Number pokazuje klawiaturę numeryczną.
+
+43. Scaffold dostarcza podstawowy układ ekranu.
+
+44. MaterialTheme odpowiada za styl aplikacji.
+
+45. Surface tworzy powierzchnię zgodną z motywem.
+
+46. rememberSaveable jest najlepsze do prostego zapisu stanu po obrocie.
+
+47. Compose ogranicza ilość kodu XML i upraszcza tworzenie UI.

@@ -1,0 +1,39 @@
+1.  Dodaje odstępy od elementów Scaffolda (np. BottomBar).
+2.  Column tworzy wszystko od razu, LazyColumn tylko widoczne elementy.
+3.  Bo ładuje elementy dopiero gdy są potrzebne.
+4.  Compose nie obserwuje zmian zwykłej MutableList.
+5.  Tworzy listę obserwowaną przez Compose i wywołuje rekompozycję.
+6.  Tworzy się od nowa przy każdej rekompozycji.
+7.  Zarządza przechodzeniem między ekranami.
+8.  Wyświetla aktualny ekran na podstawie trasy.
+9.  To mapa wszystkich ekranów i przejść.
+10. Tworzy i zapamiętuje NavController między rekompozycjami.
+11. Określa pierwszy ekran aplikacji.
+12. Definiuje ekran przypisany do danej trasy.
+13. Np. “details/{id}” oraz navigate(“details/5”).
+14. Żeby Navigation wiedziało jak odczytać argument.
+15. Daje dostęp do argumentów przekazanych do ekranu.
+16. Wraca do poprzedniego ekranu.
+17. Pozwala zaznaczyć aktualną zakładkę.
+18. Zapobiega tworzeniu wielu kopii tego samego ekranu.
+19. Zapewnia jedną instancję obiektu w aplikacji.
+20. Tworzony jest dopiero przy pierwszym użyciu.
+21. Gdy potrzebna jest pełna kontrola nad tworzeniem instancji.
+22. Najpierw sprawdza instancję bez blokady, potem z blokadą.
+23. Zapewnia bezpieczeństwo wątków.
+24. Gwarantuje poprawną widoczność zmian między wątkami.
+25. Ułatwia tworzenie złożonych obiektów.
+26. Ma osobną klasę Builder i metody zwracające builder.
+27. Tworzy obiekty bez ujawniania szczegółów tworzenia.
+28. Przez funkcję lub companion object.
+29. Pozwala wywoływać obiekt jak funkcję.
+30. Oddziela źródło danych od logiki aplikacji.
+31. Jedno główne źródło danych w aplikacji.
+32. To znaczniki dodające dodatkowe informacje do kodu.
+33. @Composable, @Preview.
+34. Obiekt informuje obserwatorów o zmianach.
+35. Nie trzeba ciągle sprawdzać zmian ręcznie.
+36. Zmienia zachowanie obiektu zależnie od stanu.
+37. State to wzorzec projektowy, Compose State służy do aktualizacji UI.
+38. Pozwala podmieniać algorytmy w czasie działania.
+39. Pośredniczy w komunikacji między obiektami i zmniejsza zależności.
